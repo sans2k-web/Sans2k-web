@@ -1,16 +1,21 @@
 ## Hi there 👋
+# Привет, я sans2k! 👋
 
-<!--
-**sans2k-web/Sans2k-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🐍 Python-разработчик в процессе становления
+*Пытаюсь не сойти с ума после Scratch и древнего OpenGL.*
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Мои изыскания:
+- **Python**: Изучаю базу и архитектуру (переезд со Scratch прошел успешно).
+- **Gamedev**: Ищу идеальный движок для слабых ПК (в приоритете производительность и гибкость).
+- **Projects**: Пишу небольшие утилиты и делюсь опытом здесь.
+
+### 🛠 Стек и инструменты:
+![Python](https://shields.io)
+![Git](https://shields.io)
+
+> **Девиз:** `print("Если код работает — не трогай его")`
+
+---
+![Статистика GitHub](https://vercel.app)
